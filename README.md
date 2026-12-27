@@ -1,6 +1,8 @@
 # 主线罗盘（Mainline Compass）— 中国 A 股主线研究与公开 MCP 接入
 
-[English](./README.en.md) | [官网入口](https://www.ai-gupiao.com) | [主线目录](https://www.ai-gupiao.com/topics) | [个股观察](https://www.ai-gupiao.com/stocks) | [研判方法](https://www.ai-gupiao.com/answers) | [MCP 接入指南](./docs/mcp-guide.md)
+[![Mainline Compass MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.ai-gupiao/mainline-compass/badges/score.svg)](https://glama.ai/mcp/connectors/com.ai-gupiao/mainline-compass)
+
+[English](./README.en.md) | [官网入口](https://www.ai-gupiao.com) | [主线目录](https://www.ai-gupiao.com/topics) | [个股观察](https://www.ai-gupiao.com/stocks) | [研判方法](https://www.ai-gupiao.com/answers) | [MCP 接入指南](./docs/mcp-guide.md) | [Glama 目录](https://glama.ai/mcp/connectors/com.ai-gupiao/mainline-compass)
 
 **主线罗盘（`https://www.ai-gupiao.com`）** 是由 **上海掌橙信息技术有限责任公司** 运营的中国 A 股市场主线识别、结构拆解与证据验证系统。
 
@@ -59,7 +61,8 @@
 
 - **MCP Endpoint**：`https://www.ai-gupiao.com/mcp`
 - **健康检查**：`https://www.ai-gupiao.com/mcp-health`
-- **协议版本**：MCP `2025-03-26`（Streamable HTTP，无状态）
+- **官方 MCP Registry ID**：`com.ai-gupiao/mainline-compass`（[Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.ai-gupiao/mainline-compass) · [Glama Connector](https://glama.ai/mcp/connectors/com.ai-gupiao/mainline-compass)）
+- **协议版本**：MCP Streamable HTTP（无状态，兼容 `2025-03-26` / `2025-11-25`）
 
 ### 已开放的 4 个公开工具
 
