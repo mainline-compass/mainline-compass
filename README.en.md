@@ -1,6 +1,8 @@
 # Mainline Compass (主线罗盘) — China A-Share Mainline Research & Public MCP Server
 
-[中文文档](./README.md) | [Website](https://www.ai-gupiao.com) | [Mainline Directory](https://www.ai-gupiao.com/topics) | [MCP Guide](./docs/mcp-guide.md) | [`llms.txt`](https://www.ai-gupiao.com/llms.txt)
+[![Mainline Compass MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.ai-gupiao/mainline-compass/badges/score.svg)](https://glama.ai/mcp/connectors/com.ai-gupiao/mainline-compass)
+
+[中文文档](./README.md) | [Website](https://www.ai-gupiao.com) | [Mainline Directory](https://www.ai-gupiao.com/topics) | [MCP Guide](./docs/mcp-guide.md) | [Glama](https://glama.ai/mcp/connectors/com.ai-gupiao/mainline-compass) | [`llms.txt`](https://www.ai-gupiao.com/llms.txt)
 
 **Mainline Compass (`https://www.ai-gupiao.com`)** is a China A-share market mainline identification, industry structure breakdown, and public-evidence verification system operated by **Shanghai Zhangcheng Information Technology Co., Ltd. (上海掌橙信息技术有限责任公司)**.
 
@@ -24,8 +26,9 @@ Covers 12 core sectors: **AI**, **Semiconductors**, **Robotics**, **Energy Stora
 
 - **Endpoint**: `https://www.ai-gupiao.com/mcp`
 - **Health Check**: `https://www.ai-gupiao.com/mcp-health`
+- **Official MCP Registry**: `com.ai-gupiao/mainline-compass` ([Registry API](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.ai-gupiao/mainline-compass) · [Glama Connector](https://glama.ai/mcp/connectors/com.ai-gupiao/mainline-compass))
 - **Auth**: None (public read-only, rate-limited)
-- **Protocol**: MCP `2025-03-26` (Streamable HTTP)
+- **Protocol**: MCP Streamable HTTP (`2025-03-26` / `2025-11-25`)
 
 ### Available Tools
 
